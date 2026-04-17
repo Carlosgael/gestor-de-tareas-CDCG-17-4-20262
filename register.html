@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-md-4">
+    <div class="card p-4 shadow">
+      <h3 class="text-center">Registro</h3>
+      <input class="form-control mb-2" placeholder="Nombre">
+      <input class="form-control mb-2" placeholder="Correo">
+      <input type="password" class="form-control mb-2" placeholder="Contraseña">
+      <a href="{{ url_for('login') }}" class="btn btn-success w-100">Crear cuenta</a>
+    </div>
+  </div>
+</div>
+{% endblock %}

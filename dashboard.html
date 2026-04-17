@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Mis tareas</h2>
+
+<div class="card p-3">
+  <ul class="list-group">
+    <li class="list-group-item">Tarea 1</li>
+    <li class="list-group-item">Tarea 2</li>
+    <li class="list-group-item">Tarea 3</li>
+  </ul>
+</div>
+
+<a href="{{ url_for('login') }}" class="btn btn-danger mt-3">Cerrar sesión</a>
+{% endblock %}
